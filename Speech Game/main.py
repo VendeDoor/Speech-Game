@@ -7,9 +7,21 @@ from googletrans import Translator
 translator = Translator()
 
 words_by_level = {
-    "facil": ["gato", "perro", "manzana", "leche", "sol"],
-    "medio": ["banano", "escuela", "amigo", "ventana", "amarillo"],
-    "dificil": ["tecnologia", "universidad", "informacion", "pronunciacion", "imaginacion"]
+    "facil": [
+        "gato", "perro", "manzana", "leche", "sol",
+        "agua", "libro", "casa", "arbol", "pez",
+        "mesa", "silla", "rojo", "azul", "verde"
+    ],
+    "medio": [
+        "banano", "escuela", "amigo", "ventana", "amarillo",
+        "montaña", "naranja", "zapato", "caballo", "invierno",
+        "hermano", "estrella", "playa", "reloj", "espejo"
+    ],
+    "dificil": [
+        "tecnologia", "universidad", "informacion", "pronunciacion", "imaginacion",
+        "ardilla", "refrigerador", "biblioteca", "mariposa", "chocolate",
+        "vegetales", "temperatura", "fotografia", "experiencia", "arquitectura"
+    ]
 }
 
 print("🌟 ¡Bienvenido al juego de pronunciación bilingüe (Edición Pro)! 🎧🗣️\n")
